@@ -1,0 +1,33 @@
+name: Feature / melhoria
+description: Nova capacidade ou melhoria de algo existente
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Problema ou necessidade
+      description: Qual pergunta ou necessidade isso responde? Evidência disponível, se houver.
+    validations:
+      required: true
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Proposta
+      description: O que seria construído, no menor escopo suficiente.
+    validations:
+      required: true
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Alternativas consideradas
+      description: Outras formas de resolver e por que não foram escolhidas.
+    validations:
+      required: false
+  - type: textarea
+    id: criterios
+    attributes:
+      label: Critérios de aceite
+      description: Como saber que está pronto e verificado.
+    validations:
+      required: true
