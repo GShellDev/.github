@@ -1,0 +1,33 @@
+name: Bug
+description: Algo não funciona como documentado
+title: "bug: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: comportamento
+    attributes:
+      label: Comportamento observado
+      description: O que acontece, com evidência (saída, log, captura) quando houver.
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Comportamento esperado
+      description: O que deveria acontecer, e onde isso está documentado.
+    validations:
+      required: true
+  - type: textarea
+    id: reproducao
+    attributes:
+      label: Passos para reproduzir
+      description: Configuração e comandos mínimos, sem dados sensíveis nem chaves.
+    validations:
+      required: true
+  - type: input
+    id: versao
+    attributes:
+      label: Versão ou commit
+      placeholder: "ex.: 0.1.0 / abc1234"
+    validations:
+      required: false
