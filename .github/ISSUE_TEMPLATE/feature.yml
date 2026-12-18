@@ -1,0 +1,33 @@
+name: Funcionalidade
+description: Algo que ainda não existe e deveria
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Problema
+      description: Que problema concreto isso resolve, para quem.
+    validations:
+      required: true
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Proposta
+      description: O comportamento desejado, do ponto de vista de quem usa.
+    validations:
+      required: true
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Alternativas consideradas
+      description: O que já dá para fazer hoje e por que não basta.
+    validations:
+      required: false
+  - type: checkboxes
+    id: escopo
+    attributes:
+      label: Escopo
+      options:
+        - label: Não exige dados sensíveis nem credenciais novas
+          required: false
